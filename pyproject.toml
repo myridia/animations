@@ -1,0 +1,9 @@
+[project]
+name = "animation"
+version = "0.1.0"
+description = "2D animation as code: SVG drawings moved by a Python script"
+requires-python = ">=3.11"
+dependencies = ["resvg-py", "pyyaml", "pillow"]
+
+[tool.uv]
+package = false

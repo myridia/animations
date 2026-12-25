@@ -1,0 +1,143 @@
+size: [1920, 1080]
+fps: 30
+scenes:
+  - name: leave_school
+    duration: 9.5
+    background: street
+    camera: {follow: boy, screen_x: 800, min: 0, max: 1500, delay: 0.45}
+    doors:
+      - {part: school_door, start: 0.2, duration: 0.6}
+    actors:
+      - name: boy
+        art: boy
+        scale: 1.3
+        clip_left: 630
+        ground: [[720, 842], [1350, 905]]
+        walk: {from: 520, to: 1960, start: 0.4, cycle: 0.8, stride: 79}
+        wave: {start: 7.2, end: 9.2}
+        blink: [2.1, 4.6, 7.0, 8.4]
+
+  - name: letter_to_santa
+    duration: 64
+    background: condo_street
+    camera:
+      keys:
+        - [0, 960, 540, 1]
+        - [2.5, 960, 540, 1]
+        - [6, 1175, 706, 5]
+        - [13.5, 1175, 706, 5]
+        - [19.5, 1035, 706, 5]
+        - [23.3, 1035, 706, 5]
+        - [27, 1130, 700, 3.4]
+        - [31.5, 960, 540, 1]
+        - [43.5, 960, 540, 1]
+        - [48.5, 950, 700, 4.2]
+        - [53.5, 950, 700, 4.2]
+        - [58, 960, 540, 1]
+        - [64, 960, 540, 1]
+    actors:
+      - name: child
+        art: boy
+        place: child_place
+        scale: 1
+        x: 590
+        face: left
+        sitting: true
+        hide: [backpack, strap]
+        blink: [1.5, 6.4, 13, 16, 20.1, 22.2, 25, 30.6]
+        actions:
+          - {do: write, start: 0, end: 12.6}
+          - {do: stand, start: 13, duration: 0.9}
+          - {do: carry, start: 13, end: 20.9}
+          - {do: walk, start: 14, to: -352, cycle: 0.8}
+          - {do: reach, start: 20.3, end: 21.7}
+          - {do: look_up, start: 21.8, end: 23}
+          - {do: turn, start: 23, duration: 0.4}
+          - {do: walk, start: 23.4, to: 1140, cycle: 0.7}
+          - {do: turn, start: 31.9, duration: 0.4}
+          - {do: sit, start: 32.3, duration: 0.8}
+          - {do: sleep, start: 34}
+    props:
+      - {art: santa, place: santa_place}
+    trails:
+      - {place: trail_place, follow: santa, start: 42.4, end: 48.5, life: 2.2, rate: 60}
+      - {place: trail_place, follow: santa, start: 53.6, end: 60, life: 2.2, rate: 60}
+    tracks:
+      sky_dusk: {opacity: [[25, 0], [31.5, 1]]}
+      sky_night: {opacity: [[32, 0], [37.5, 1]]}
+      stars: {opacity: [[34, 0], [38.5, 1]]}
+      stars_0: {twinkle: [2.3, 0]}
+      stars_1: {twinkle: [3.1, 0.3]}
+      stars_2: {twinkle: [1.9, 0.6]}
+      stars_3: {twinkle: [2.7, 0.8]}
+      stars_4: {twinkle: [3.7, 0.1]}
+      sun: {path: [[0, 760, 150], [22, 660, 130], [28, 440, 230], [34, 230, 760]]}
+      moon: {path: [[31.5, 900, 780], [35, 720, 420], [39, 430, 220]]}
+      moon_halo: {scale: [[40, 1], [41.5, 1.5], [43, 1], [59, 1], [60.3, 1.6], [61.5, 1]]}
+      clouds: {x: [[0, 0], [64, -110]], opacity: [[30, 0.95], [37, 0.16]]}
+      town: {tint: [[27, 0], [32, 0.35], [37.5, 1]]}
+      condo: {tint: [[27, 0], [32, 0.35], [37.5, 1]]}
+      balcony: {tint: [[27, 0], [32, 0.35], [37.5, 0.9]]}
+      walls: {tint: [[27, 0], [32, 0.35], [37.5, 0.9]]}
+      room: {tint: [[27, 0], [32, 0.2], [35.5, 0.2], [36.5, 0.85]]}
+      town_lights: {opacity: [[31, 0], [33.5, 1], [37, 1], [39.5, 0.08]]}
+      town_lamps: {opacity: [[31, 0], [33, 1], [38, 1], [40, 0.45]]}
+      condo_lights_0: {opacity: [[30.5, 0], [31.2, 1], [36.8, 1], [37.2, 0]]}
+      condo_lights_1: {opacity: [[31.8, 0], [32.5, 1], [38, 1], [38.4, 0]]}
+      condo_lights_2: {opacity: [[32.6, 0], [33.2, 1], [39.2, 1], [39.6, 0]]}
+      room_light: {opacity: [[30.6, 0], [31.2, 0.85], [35.5, 0.85], [36, 0]]}
+      tree_lights_0: {twinkle: [1.6, 0]}
+      tree_lights_1: {twinkle: [1.6, 0.33]}
+      tree_lights_2: {twinkle: [1.6, 0.66]}
+      table_paper: {opacity: [[13.2, 1], [13.4, 0]]}
+      rail_letter: {x: [[0, -432]], y: [[0, -146]], opacity: [[20.88, 0], [20.9, 1], [50.9, 1], [50.92, 0]]}
+      santa:
+        path:
+          - [42, 430, 220, 0.012]
+          - [44.3, 560, 330, 0.06]
+          - [46.5, 760, 560, 0.15]
+          - [48.8, 912, 760, 0.24]
+          - [53.2, 912, 760, 0.24]
+          - [55.5, 740, 590, 0.17]
+          - [57.8, 560, 360, 0.07]
+          - [60, 430, 220, 0.012]
+        bob: [9, 1.7]
+        flip: [[48.1, 1], [48.6, -1]]
+        rotate: [[42, 24], [46.8, 24], [48.6, 0], [53.2, 0], [54.4, 26], [60, 26]]
+        opacity: [[42, 0], [42.6, 1], [59.4, 1], [60, 0]]
+      santa_light:
+        path:
+          - [42, 430, 220, 0.5]
+          - [44.3, 560, 325, 0.62]
+          - [46.5, 760, 545, 0.8]
+          - [48.8, 912, 735, 1]
+          - [53.2, 912, 735, 1]
+          - [55.5, 740, 575, 0.8]
+          - [57.8, 560, 355, 0.65]
+          - [60, 430, 220, 0.5]
+        opacity: [[40.8, 0], [42, 1], [44.5, 1], [47, 0.35], [55, 0.35], [57.5, 1], [60, 1], [61.2, 0]]
+      santa_star: {opacity: [[45, 1], [47.4, 0], [54.5, 0], [57, 1]], scale: [[42, 1.5], [44, 1.1]]}
+      santa_body: {flip: [[49, 1], [49.4, -1], [52.4, -1], [52.8, 1]]}
+      santa_arm: {rotate: [[49.6, -40], [50.7, -62], [51.2, -62], [52.1, -45]]}
+      santa_forearm: {rotate: [[49.6, -45], [50.7, -14], [51.2, -14], [52.1, -80]]}
+      santa_letter: {opacity: [[50.9, 0], [50.92, 1]]}
+      santa_head: {rotate: [[49.6, 0], [50.6, 8], [51.4, 8], [52.2, -4]], swing: [1.5, 0.9, 0]}
+      deer_a: {swing: [3, 0.7, 0]}
+      deer_b: {swing: [3, 0.7, 0.3]}
+      deer_a_leg_0: {swing: [24, 0.7, 0]}
+      deer_a_leg_1: {swing: [24, 0.7, 0.5]}
+      deer_a_leg_2: {swing: [24, 0.7, 0.15]}
+      deer_a_leg_3: {swing: [24, 0.7, 0.65]}
+      deer_b_leg_0: {swing: [24, 0.7, 0.3]}
+      deer_b_leg_1: {swing: [24, 0.7, 0.8]}
+      deer_b_leg_2: {swing: [24, 0.7, 0.45]}
+      deer_b_leg_3: {swing: [24, 0.7, 0.95]}
+      letter_close: {opacity: [[6.8, 0], [7.3, 1], [12, 1], [12.5, 0]]}
+      reveal_1: {width: [[7.3, 10], [8.3, 315]]}
+      reveal_2: {width: [[8.3, 0], [9.5, 520]]}
+      reveal_3: {width: [[9.5, 0], [10.8, 610]]}
+      reveal_4: {width: [[10.8, 0], [11.7, 520]]}
+      big_pencil:
+        x: [[7.3, 570], [8.3, 875], [8.35, 570], [9.5, 1080], [9.55, 570], [10.8, 1170], [10.85, 590], [11.7, 1080]]
+        y: [[7.3, 390], [8.3, 390], [8.35, 505], [9.5, 480], [9.55, 620], [10.8, 590], [10.85, 780], [11.7, 760]]
+      fade: {opacity: [[0, 1], [0.8, 0], [62.2, 0], [63.7, 1]]}
